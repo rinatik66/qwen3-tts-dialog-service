@@ -1,12 +1,6 @@
-venv/
-.venv/
 __pycache__/
-*.pyc
-*.pyo
-.pytest_cache/
-output/*.wav
-output/*.mp3
-*.egg-info/
-dist/
-build/
+*.py[cod]
+.venv/
+venv/
+output/
 .DS_Store
