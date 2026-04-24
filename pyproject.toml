@@ -1,0 +1,22 @@
+[project]
+name = "qwen3-tts-dialog-service"
+version = "0.1.0"
+description = "Сервис озвучивания диалогов по ролям на основе Qwen3-TTS"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.109.0",
+    "uvicorn[standard]>=0.27.0",
+    "qwen-tts>=0.0.1",
+    "soundfile>=0.12.1",
+    "pydantic>=2.5.0",
+    "torch>=2.1.0",
+    "numpy>=1.24.0",
+]
+
+[project.scripts]
+qwen3-tts-dialog = "app.main:run"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
